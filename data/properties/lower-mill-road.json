@@ -1,6 +1,6 @@
 {
   "title": "Lower Mill Road Tract",
-  "status": "For Sale",
+  "status": "Under Contract",
   "featured": false,
   "acres": 28,
   "price": 180000,
@@ -58,5 +58,6 @@
     "assets/img/properties/lower-mill-road-tract-05.webp",
     "assets/img/properties/lower-mill-road-tract-06.webp",
     "assets/img/properties/lower-mill-road-tract-07.webp"
-  ]
+  ],
+  "photoNote": ""
 }

@@ -1,6 +1,6 @@
 {
   "title": "557 Faust Farm Road",
-  "status": "For Sale",
+  "status": "Sold",
   "featured": true,
   "acres": 25,
   "price": 237500,
@@ -42,5 +42,6 @@
     "assets/img/properties/557-faust-farm-road-05.webp",
     "assets/img/properties/557-faust-farm-road-06.webp",
     "assets/img/properties/557-faust-farm-road-07.webp"
-  ]
+  ],
+  "photoNote": ""
 }

@@ -1,6 +1,6 @@
 {
   "title": "Brewer's Bridge Tract",
-  "status": "For Sale",
+  "status": "Under Contract",
   "featured": true,
   "acres": 110,
   "price": 506000,
@@ -55,5 +55,6 @@
     "assets/img/properties/brewer-s-bridge-tract-08.webp",
     "assets/img/properties/brewer-s-bridge-tract-09.webp",
     "assets/img/properties/brewer-s-bridge-tract-10.webp"
-  ]
+  ],
+  "photoNote": ""
 }

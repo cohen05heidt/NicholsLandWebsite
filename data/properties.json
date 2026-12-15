@@ -1,5 +1,97 @@
 [
   {
+    "id": "centerville-road-tract",
+    "title": "Centerville Road Tract",
+    "acres": 221.45,
+    "acresLabel": "221.45± Acres",
+    "price": 1107250,
+    "priceLabel": "$1,107,250",
+    "status": "For Sale",
+    "featured": true,
+    "county": "Oglethorpe",
+    "state": "GA",
+    "city": "Lexington",
+    "locationLabel": "Lexington, Oglethorpe, GA",
+    "types": [
+      "Timber",
+      "Recreational",
+      "Homesite",
+      "Investment"
+    ],
+    "listed": "2026-12-15",
+    "lat": 33.907273,
+    "lng": -82.997746,
+    "coordsApprox": true,
+    "summary": "Conveniently located less than 40 minutes from downtown Athens and just 10 minutes from Lexington, GA this 221.45 ± acre property is a great recreational property, land investment, or homesite. The property features a mix of planted pine stands ranging in age from 1 to 31 years old, along with areas of hardwood timber. Rains Branch winds through the property, offering approximately 4,100 feet of internal creek frontage that could be used for a pondside. Access is offered by approximately 3,800 feet of paved frontage along Centerville Road, as well as additional paved road frontage on Lloyd Smith Road. Whether you are looking for a recreational property, a long-term land investment, or a homesite with proximity to Athens, this property offers a rare opportunity in Oglethorpe County.",
+    "bullets": [],
+    "directions": "From Lexington, GA turn left onto Hwy 77 N. Continue on Hwy 77 N for 7 miles and then take a right onto Centerville Road. Once on Centerville Road the tract will be on your left in 0.25 miles.",
+    "docs": [
+      {
+        "label": "Aerial Map",
+        "url": "/assets/img/properties/centerville-road-tract-aerial-map.pdf?v=819cd47e"
+      },
+      {
+        "label": "Topo Map",
+        "url": "/assets/img/properties/centerville-road-tract-topo-map.pdf?v=f7804319"
+      },
+      {
+        "label": "Location Map",
+        "url": "/assets/img/properties/centerville-road-tract-location-map.pdf?v=bf610298"
+      },
+      {
+        "label": "Survey (Tract 1)",
+        "url": "/assets/img/properties/centerville-road-plat.pdf?v=556b64bf"
+      }
+    ],
+    "images": [
+      "/assets/img/properties/1-print-outline-2.webp?v=ec206aba",
+      "/assets/img/properties/2-print-22.webp?v=9212ca98",
+      "/assets/img/properties/3-print-25.webp?v=a2a1b4e6",
+      "/assets/img/properties/4-print-1.webp?v=c5ea22be",
+      "/assets/img/properties/5-print-4.webp?v=4061c731",
+      "/assets/img/properties/6-print-6.webp?v=7b3e8a89",
+      "/assets/img/properties/7-print-7.webp?v=6553b777",
+      "/assets/img/properties/8-print-8.webp?v=e69479d5",
+      "/assets/img/properties/9-print-9.webp?v=a327447f",
+      "/assets/img/properties/10-print-10.webp?v=3b5d90d5",
+      "/assets/img/properties/11-print-12.webp?v=12d7594f",
+      "/assets/img/properties/12-print-14.webp?v=833d7485",
+      "/assets/img/properties/14-print-16.webp?v=aa831e1d",
+      "/assets/img/properties/15-print-17.webp?v=397f3e29",
+      "/assets/img/properties/16-print-18.webp?v=64f7635b",
+      "/assets/img/properties/17-print-19.webp?v=748ec387",
+      "/assets/img/properties/18-print-21.webp?v=afa63563",
+      "/assets/img/properties/19-print-27.webp?v=41a4ac68",
+      "/assets/img/properties/20-print-28.webp?v=1dec2d4d",
+      "/assets/img/properties/21-print-30.webp?v=71d86b84",
+      "/assets/img/properties/22-print-31.webp?v=8be481de",
+      "/assets/img/properties/23-print-33.webp?v=c1fccc15",
+      "/assets/img/properties/24-print-34.webp?v=24faf3fd",
+      "/assets/img/properties/25-print-36.webp?v=49362a1e",
+      "/assets/img/properties/26-print-38.webp?v=8351a187",
+      "/assets/img/properties/27-print-39.webp?v=5dee8165",
+      "/assets/img/properties/28-print-40.webp?v=3db47028",
+      "/assets/img/properties/29-print-42.webp?v=c6d64869",
+      "/assets/img/properties/30-print-43.webp?v=1785065f",
+      "/assets/img/properties/31-print-44.webp?v=accbea7d",
+      "/assets/img/properties/32-print-46.webp?v=32644a51",
+      "/assets/img/properties/33-print-47.webp?v=8dad0121",
+      "/assets/img/properties/34-print-48.webp?v=fcae13b9",
+      "/assets/img/properties/35-print-49.webp?v=58291c90",
+      "/assets/img/properties/36-print-50.webp?v=51c0d46a",
+      "/assets/img/properties/37-print-51.webp?v=09c47138",
+      "/assets/img/properties/38-print-53.webp?v=0557d38e",
+      "/assets/img/properties/39-print-54.webp?v=798398a4",
+      "/assets/img/properties/40-print-55.webp?v=4a28a714",
+      "/assets/img/properties/41-print-56.webp?v=95eb1ca6",
+      "/assets/img/properties/42-print-57.webp?v=8f34daa2",
+      "/assets/img/properties/43-print-59.webp?v=5b8cccb4",
+      "/assets/img/properties/44-print-60.webp?v=85b7e969",
+      "/assets/img/properties/45-print-61.webp?v=bd4747b8",
+      "/assets/img/properties/46-print-63.webp?v=669208f1"
+    ]
+  },
+  {
     "id": "tillman-creek-timberland",
     "title": "Tillman Creek Timberland",
     "acres": 188,

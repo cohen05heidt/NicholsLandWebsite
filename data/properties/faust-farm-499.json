@@ -1,6 +1,6 @@
 {
   "title": "499 Faust Farm Road",
-  "status": "For Sale",
+  "status": "Under Contract",
   "featured": false,
   "acres": 25,
   "price": 237500,
@@ -39,5 +39,6 @@
     "assets/img/properties/499-faust-farm-road-03.webp",
     "assets/img/properties/499-faust-farm-road-04.webp",
     "assets/img/properties/499-faust-farm-road-05.webp"
-  ]
+  ],
+  "photoNote": ""
 }
